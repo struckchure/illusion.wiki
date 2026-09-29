@@ -21,6 +21,8 @@ defaults.Plugins(defaults.Config{
 
 The loop runs until the window is closed (or Escape is pressed, unless `KeepEscape` is set) or something calls `cmd.Exit()`. GPU resources are released before the window closes.
 
+In the browser the window is the page's canvas and each frame runs from `requestAnimationFrame`: `TargetFPS` has no effect and Escape doesn't quit. See [[Web Builds]].
+
 The `window.Window` resource is refreshed at the start of every frame:
 
 | Field / method | |

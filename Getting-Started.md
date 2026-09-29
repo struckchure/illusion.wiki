@@ -9,11 +9,15 @@
 
 So far Illusion has only been run on macOS (Apple Silicon).
 
+For browser builds you also need [emscripten](https://emscripten.org); see [[Web Builds]].
+
 ## Install
 
 ```bash
 go get github.com/struckchure/illusion
 ```
+
+Or start from the [[Game Template]], which sets up a module, a starter game and a Makefile for desktop and browser builds.
 
 ## Your first scene
 
@@ -96,3 +100,5 @@ go run ./examples/cube
 | `bee` | A physics garden: character controller, dynamic bodies, collision events, raycasts, a loaded model, hierarchy, sounds, collider debug view |
 | `sprites` | 2D: sprites, a generated sprite-sheet animation, a 2D camera, text, gizmos, sound |
 | `physics` | A platformer playground built from the models in `examples/assets` |
+
+Every example also builds for the browser, e.g. `web/build.sh -a examples/assets ./examples/bee`; see [[Web Builds]].

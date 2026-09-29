@@ -2,6 +2,7 @@
 
 **Start**
 - [[Getting Started]]
+- [[Game Template]]
 
 **Core**
 - [[App and Plugins]]
@@ -23,5 +24,6 @@
 - [[Physics]]
 
 **More**
+- [[Web Builds]]
 - [[Testing and Tooling]]
 - [[Limitations]]

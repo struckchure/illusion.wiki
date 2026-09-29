@@ -24,3 +24,4 @@ Illusion is young. Things that aren't there yet, or that work differently from w
 
 **Platforms**
 - So far only run on macOS (Apple Silicon). Linux should work with the right headers; Windows is untested.
+- Browser builds are experimental: they cover the raylib functions illusion and its examples use, only the default font, and not meshes you build yourself. See [[Web Builds]].

@@ -37,6 +37,8 @@ func jump(a *audio.Audio, s *illusion.Res[Sounds], keys *illusion.Res[input.Keys
 
 The master volume is the `audio.Settings{Volume}` resource.
 
+In the browser, sound stays off until the player clicks, taps or presses a key on the page (browsers require it); nothing needs to change in your code.
+
 ## Sounds from code
 
 No sound files yet? Generate beeps:

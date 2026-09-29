@@ -39,6 +39,8 @@ func setup(models *asset.Loader[render.Model], textures *asset.Loader[render.Tex
 
 Paths are relative to the asset root, `"assets"` by default. Set it with `defaults.Config{AssetRoot: "..."}` or `asset.Plugin{Root: "..."}`. Loading happens immediately, on the main thread, so GPU assets are ready right away.
 
+In browser builds, bundle the asset directory into the page (`web/build.sh -a assets`); the same paths then work unchanged. See [[Web Builds]].
+
 Loading is **reference counted**. Loading a path that's already loaded returns the same handle and adds a reference; equivalent paths (`"a.png"`, `"./a.png"`) count as the same file. `Release(h)` drops a reference, and the asset is freed when the last one goes. Copying a handle into a component doesn't add a reference; Go has no destructors to take it away again.
 
 | Loader method | |

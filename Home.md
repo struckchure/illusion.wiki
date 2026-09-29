@@ -29,7 +29,7 @@ func spin(q *illusion.Query2[Spin, transform.Transform], t *illusion.Res[illusio
 
 ## Where to start
 
-1. [[Getting Started]]: install, requirements and your first scene.
+1. [[Getting Started]]: install, requirements and your first scene. To start a project with everything set up, use the [[Game Template]].
 2. The core ideas, in order:
    - [[App and Plugins]]
    - [[Systems and Parameters]]
@@ -47,11 +47,13 @@ func spin(q *illusion.Query2[Spin, transform.Transform], t *illusion.Res[illusio
    - [[Audio]]
    - [[Diagnostics]]
    - [[Physics]]
-4. [[Testing and Tooling]]: headless tests, scripted input and code generation.
-5. [[Limitations]]: what isn't there yet.
+4. [[Web Builds]]: running the same game in the browser.
+5. [[Testing and Tooling]]: headless tests, scripted input and code generation.
+6. [[Limitations]]: what isn't there yet.
 
 ## Design choices
 
 - **No reflection.** Systems are wrapped with generic adapters (`Fn0` … `Fn8`) that Go type-checks at compile time. A wrong parameter type is a build error, not a runtime panic.
 - **Ark all the way down.** Queries, resources, relations and observers are Ark's. Illusion adds scheduling, parameters and commands on top, and never hides the world from you.
-- **One thread.** raylib must run on the main thread, so systems run one after another. Jolt uses its own worker threads internally.
+- **One thread.** raylib must run on the main thread, so systems run one after another. Jolt uses its own worker threads internally (except in the browser).
+- **Desktop and web from one source.** The same code builds natively with cgo, or for the browser with raylib and Jolt compiled by emscripten. See [[Web Builds]].
