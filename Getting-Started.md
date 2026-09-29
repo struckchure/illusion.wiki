@@ -5,9 +5,10 @@
 - Go 1.25 or newer.
 - A C and C++ toolchain for cgo. raylib and Jolt are compiled from source the first time you build (Jolt takes about half a minute); later builds come from Go's build cache.
   - **macOS:** Xcode Command Line Tools: `xcode-select --install`.
-  - **Linux:** gcc/g++ plus raylib's X11/OpenGL headers, e.g. on Debian/Ubuntu: `libgl1-mesa-dev libxi-dev libxcursor-dev libxrandr-dev libxinerama-dev`.
+  - **Linux:** gcc/g++ plus raylib's X11/Wayland/OpenGL headers, e.g. on Debian/Ubuntu: `libgl1-mesa-dev libx11-dev libxi-dev libxcursor-dev libxrandr-dev libxinerama-dev libwayland-dev libxkbcommon-dev`.
+  - **Windows:** MinGW-w64 gcc/g++ on your PATH, e.g. from [MSYS2](https://www.msys2.org) or [WinLibs](https://winlibs.com). The C++ runtime is linked statically, so the games you build run without MinGW's DLLs.
 
-So far Illusion has only been run on macOS (Apple Silicon).
+CI builds and tests Illusion on Linux, macOS and Windows; games have been played on macOS (Apple Silicon).
 
 For browser builds you also need [emscripten](https://emscripten.org); see [[Web Builds]].
 

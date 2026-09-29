@@ -58,7 +58,7 @@ Desktop builds read `assets/` from the working directory, so run the game from t
 
 With the workflow, every push to `main` and every pull request:
 
-- vets, tests and builds the game on Linux and macOS, and uploads each binary as an artifact;
+- vets, tests and builds the game on Linux, macOS and Windows, and uploads each binary as an artifact;
 - builds it for the browser with emscripten (`make web`) and uploads `build/web` as an artifact, ready to host.
 
 The emscripten version is pinned in the workflow, and the compiled raylib and Jolt are cached between runs.

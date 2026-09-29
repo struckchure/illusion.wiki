@@ -23,5 +23,5 @@ Illusion is young. Things that aren't there yet, or that work differently from w
 - A rewritten OBJ copy (for files with large faces) goes in the model's folder; if that folder isn't writable, textures named in its `.mtl` can't load.
 
 **Platforms**
-- So far only run on macOS (Apple Silicon). Linux should work with the right headers; Windows is untested.
+- CI builds and tests on Linux, macOS and Windows, but games have only been played on macOS (Apple Silicon) so far.
 - Browser builds are experimental: they cover the raylib functions illusion and its examples use, only the default font, and not meshes you build yourself. See [[Web Builds]].
